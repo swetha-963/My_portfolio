@@ -54,7 +54,7 @@ const Projects = () => {
             style={{ backgroundImage: `url(${bms})` }}
           >
             <div className="project-overlay">
-              <h3>BookMyShow Clone</h3>
+              <h3>TicketVerse</h3>
               <p><b>Technologies:</b> Python, Django, HTML, CSS, Bootstrap</p>
               <p>
                 Built a movie ticket booking platform with authentication and responsive design.

@@ -1129,3 +1129,93 @@ html, body, #root {
     height: 200px;
   }
 }
+
+
+
+
+
+/* ===== CONTACT SECTION FIX ===== */
+
+.contact-section {
+  padding: 80px 10%;
+  min-height: 100vh;
+  color: white;
+  text-align: center;
+}
+
+/* Container */
+.contact-container {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap; /* IMPORTANT */
+}
+
+/* LEFT CARD */
+.contact-info {
+  flex: 1;
+  min-width: 280px;   /* ✅ prevents breaking */
+  max-width: 380px;   /* keeps design */
+  width: 100%;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 20px;
+}
+
+/* FORM CARD */
+.contact-form {
+  flex: 1;
+  min-width: 280px;   /* ✅ responsive */
+  max-width: 420px;
+  width: 100%;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 20px;
+}
+
+/* INPUT FIX */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+}
+
+/* BUTTON FULL WIDTH ON MOBILE */
+.contact-btn {
+  width: 100%;
+}
+
+/* ===== MOBILE FIX ===== */
+
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 60px 20px;
+  }
+
+  .contact-container {
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+  }
+
+  .contact-info,
+  .contact-form {
+    max-width: 100%;
+  }
+
+  .contact-header h2 {
+    font-size: 28px;
+  }
+
+  .contact-header p {
+    font-size: 14px;
+  }
+}
+
+.contact-header span {
+  color: #5eead4;
+}
