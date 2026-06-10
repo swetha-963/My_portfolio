@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
 import { motion } from "framer-motion";
 import { Typewriter } from "react-simple-typewriter";
-import resume from "../assets/CV.pdf";
+import resume from "../assets/SWETHA BIJU cv.pdf";
 
 
 const Hero = () => {
@@ -67,7 +67,7 @@ const Hero = () => {
 
           <a
             href={resume}
-            download="Swetha_Biju_Resume.pdf"
+            download="SWETHA BIJU CV.pdf"
             className="resume-btn"
           >
             Download Resume

@@ -1,3 +1,13 @@
+html,
+body,
+#root{
+    width:100%;
+    overflow-x:hidden;
+}
+
+
+
+
 /* Global Styling */
 * {
   margin: 0;
@@ -129,7 +139,7 @@ body {
 
 
 .hero {
-  height: 100vh;
+  min-height: 100vh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -563,7 +573,7 @@ section {
 
 .contact-section {
   padding: 80px 10%;
-  min-height: 100vh;
+  min-height:auto;
   background: linear-gradientrgba(14, 23, 41, 1);
   color: white;
   text-align: center;
@@ -1218,4 +1228,247 @@ html, body, #root {
 
 .contact-header span {
   color: #5eead4;
+}
+
+
+
+
+
+
+
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media screen and (max-width:768px){
+
+  /* Navbar */
+
+  .navbar{
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 20px;
+    gap: 15px;
+  }
+
+  .nav-links{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content:center;
+    gap:15px;
+  }
+
+  /* Hero */
+
+  .hero{
+    min-height:auto;
+    padding:100px 20px 60px;
+  }
+
+  .hero-centered{
+    width:100%;
+    max-width:100%;
+  }
+
+  .hero h1{
+    font-size:2rem;
+  }
+
+  .hero h2{
+    font-size:1.2rem;
+  }
+
+  .hero p{
+    font-size:14px;
+    line-height:1.8;
+  }
+
+  .hero-buttons{
+    flex-direction:column;
+    align-items:center;
+    gap:15px;
+  }
+
+  .primary-btn,
+  .secondary-btn,
+  .resume-btn{
+    width:220px;
+    text-align:center;
+  }
+
+  /* About */
+
+  .about{
+    padding:60px 20px;
+  }
+
+  .about-container{
+    flex-direction:column;
+  }
+
+  .about-text{
+    text-align:center;
+  }
+
+  /* Projects */
+
+  .projects{
+    padding:60px 20px;
+  }
+
+  .project-grid{
+    grid-template-columns:1fr;
+    padding:0;
+  }
+
+  .project-image{
+    height:220px;
+  }
+
+  /* Skills */
+
+  .skills-container{
+    grid-template-columns:1fr;
+  }
+
+  /* Contact */
+
+  .contact-section{
+    padding:60px 20px;
+  }
+
+  .contact-container{
+    flex-direction:column;
+  }
+
+  .contact-form,
+  .contact-info{
+    width:100%;
+    max-width:100%;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+}
+
+/* ========== MOBILE ========== */
+
+@media screen and (max-width:768px) {
+
+  .navbar {
+    padding: 20px;
+    position: relative;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: rgba(15,23,42,.95);
+
+    flex-direction: column;
+    align-items: center;
+
+    padding: 20px 0;
+
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hero {
+    min-height: 100vh;
+    padding: 100px 20px;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero h2 {
+    font-size: 1.5rem;
+  }
+
+  .hero p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .primary-btn,
+  .secondary-btn,
+  .resume-btn {
+    width: 220px;
+    text-align: center;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+    padding: 0;
+  }
+
+  .contact-container {
+    flex-direction: column;
+  }
+
+  .contact-info,
+  .contact-form {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  * {
+    cursor: auto;
+  }
+
+  .cursor,
+  .cursor-trail {
+    display: none;
+  }
 }

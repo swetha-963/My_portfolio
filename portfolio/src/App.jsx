@@ -53,7 +53,7 @@ function App() {
 
   return (
     <div className="app-container">
-      <SplashCursor/>
+      {window.innerWidth > 768 && <SplashCursor />}
       <BackgroundEffects/>
       <Navbar />
       <Hero />
